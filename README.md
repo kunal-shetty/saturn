@@ -42,7 +42,7 @@ Saturn is a browser-based IDE inspired by Cursor AI, featuring:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/code-with-antonio/polaris.git
+   git clone https://github.com/kunal-shetty/saturn.git
    cd saturn
    ```
 
